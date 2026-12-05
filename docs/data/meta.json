@@ -1,12 +1,12 @@
 {
- "lastRun": "2026-12-05T02:23:58+03:00",
- "slot": "sabah",
+ "lastRun": "2026-12-05T16:39:24+03:00",
+ "slot": "aksam",
  "weekly": false,
- "jobs": 123,
- "errors": 0,
- "new": 316,
- "merged": 23,
- "total": 20557,
+ "jobs": 135,
+ "errors": 2,
+ "new": 268,
+ "merged": 24,
+ "total": 20825,
  "llm": false,
- "seconds": 20
+ "seconds": 23
 }
