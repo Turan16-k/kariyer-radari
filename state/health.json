@@ -11,7 +11,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 6
+  "lastCount": 1
  },
  "src-044": {
   "name": "Hugging Face Daily Papers",
@@ -60,14 +60,14 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-010": {
   "name": "TRT Haber · Bilim-Teknoloji",
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 6
+  "lastCount": 4
  },
  "src-070": {
   "name": "arXiv cs.CR yeni (aynı formatta cs.LG, cs.SE, cs.DC, cs.AR)",
@@ -223,7 +223,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-092": {
   "name": "Cumhuriyet Bilim-Teknoloji",
@@ -259,7 +259,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-113": {
   "name": "Teknolojioku",
@@ -394,11 +394,10 @@
  },
  "src-157": {
   "name": "Fintechtime",
-  "fails": 1,
+  "fails": 0,
   "lastRun": "2026-12-12",
-  "lastOk": "2026-12-11",
-  "lastCount": 10,
-  "lastError": "ConnectionError: HTTPSConnectionPool(host='fintechtime.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(hos"
+  "lastOk": "2026-12-12",
+  "lastCount": 10
  },
  "src-200": {
   "name": "NVIDIA Blog",
@@ -566,7 +565,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-226": {
   "name": "IEEE Spectrum",
@@ -721,7 +720,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 12
+  "lastCount": 0
  },
  "src-216": {
   "name": "VentureBeat",
@@ -854,7 +853,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 8
+  "lastCount": 0
  },
  "src-037": {
   "name": "Devpost",
@@ -880,7 +879,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 8
+  "lastCount": 0
  },
  "src-033": {
   "name": "Youthall",
@@ -915,14 +914,14 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-028": {
   "name": "BT Haber · Güvenlik",
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 4
+  "lastCount": 0
  },
  "src-051": {
   "name": "LOG",
@@ -944,7 +943,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 3
+  "lastCount": 0
  },
  "src-091": {
   "name": "Sözcü Teknoloji",
@@ -978,7 +977,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 10
+  "lastCount": 9
  },
  "src-132": {
   "name": "Haber.aero Uzay",
@@ -1073,7 +1072,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 5
+  "lastCount": 0
  },
  "src-151": {
   "name": "Kocaeli Sanayi Odası",
@@ -1115,7 +1114,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 2
+  "lastCount": 3
  },
  "src-174": {
   "name": "SAÜ etkinlik takvimi",
@@ -1176,7 +1175,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-263": {
   "name": "Halk54 (Sakarya yerel)",
@@ -1203,7 +1202,7 @@
   "fails": 0,
   "lastRun": "2026-12-12",
   "lastOk": "2026-12-12",
-  "lastCount": 10
+  "lastCount": 2
  },
  "src-177": {
   "name": "İTÜ haberler",
