@@ -11,7 +11,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 10
+  "lastCount": 1
  },
  "src-044": {
   "name": "Hugging Face Daily Papers",
@@ -67,7 +67,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 8
+  "lastCount": 7
  },
  "src-070": {
   "name": "arXiv cs.CR yeni (aynı formatta cs.LG, cs.SE, cs.DC, cs.AR)",
@@ -224,7 +224,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-092": {
   "name": "Cumhuriyet Bilim-Teknoloji",
@@ -260,7 +260,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 25
+  "lastCount": 0
  },
  "src-113": {
   "name": "Teknolojioku",
@@ -385,7 +385,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 2
+  "lastCount": 0
  },
  "src-061": {
   "name": "Hacker News 200+ puan (hnrss)",
@@ -396,11 +396,10 @@
  },
  "src-157": {
   "name": "Fintechtime",
-  "fails": 3,
+  "fails": 0,
   "lastRun": "2026-12-16",
-  "lastOk": "2026-12-14",
-  "lastCount": 0,
-  "lastError": "ConnectionError: HTTPSConnectionPool(host='fintechtime.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(hos"
+  "lastOk": "2026-12-16",
+  "lastCount": 10
  },
  "src-200": {
   "name": "NVIDIA Blog",
@@ -725,7 +724,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 0
+  "lastCount": 5
  },
  "src-216": {
   "name": "VentureBeat",
@@ -858,7 +857,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 8
+  "lastCount": 1
  },
  "src-037": {
   "name": "Devpost",
@@ -884,14 +883,14 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-033": {
   "name": "Youthall",
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-007": {
   "name": "BT Haber",
@@ -905,7 +904,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-026": {
   "name": "T3 Vakfı / TEKNOFEST",
@@ -919,14 +918,14 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 6
+  "lastCount": 1
  },
  "src-028": {
   "name": "BT Haber · Güvenlik",
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-051": {
   "name": "LOG",
@@ -1003,7 +1002,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-138": {
   "name": "TCMB basın duyuruları RSS",
@@ -1042,7 +1041,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-141": {
   "name": "KOSGEB haberler",
@@ -1105,7 +1104,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-166": {
   "name": "Ufuk Avrupa",
@@ -1119,7 +1118,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 2
+  "lastCount": 0
  },
  "src-174": {
   "name": "SAÜ etkinlik takvimi",
@@ -1138,7 +1137,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-169": {
   "name": "Yıldız Teknopark duyurular",
@@ -1177,10 +1176,11 @@
  },
  "src-142": {
   "name": "Ticaret Bakanlığı",
-  "fails": 0,
+  "fails": 1,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 3
+  "lastCount": 3,
+  "lastError": "ConnectionError: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Max retries exceeded with url: /haberler (Caused by NameResolutionError(\"HTTPSConnection("
  },
  "src-263": {
   "name": "Halk54 (Sakarya yerel)",
@@ -1207,7 +1207,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 10
+  "lastCount": 9
  },
  "src-177": {
   "name": "İTÜ haberler",
@@ -1220,7 +1220,7 @@
   "fails": 0,
   "lastRun": "2026-12-16",
   "lastOk": "2026-12-16",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-122": {
   "name": "Gündem54 (Sakarya)",
