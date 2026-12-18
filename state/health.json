@@ -4,14 +4,14 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 1
+  "lastCount": 4
  },
  "src-018": {
   "name": "TechCrunch",
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 7
+  "lastCount": 3
  },
  "src-044": {
   "name": "Hugging Face Daily Papers",
@@ -39,7 +39,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 0
+  "lastCount": 1
  },
  "src-058": {
   "name": "DefenceTurk",
@@ -67,14 +67,14 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 10
+  "lastCount": 4
  },
  "src-070": {
   "name": "arXiv cs.CR yeni (aynı formatta cs.LG, cs.SE, cs.DC, cs.AR)",
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 7
+  "lastCount": 0
  },
  "src-003": {
   "name": "ShiftDelete.Net",
@@ -223,7 +223,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-092": {
   "name": "Cumhuriyet Bilim-Teknoloji",
@@ -259,7 +259,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 0
+  "lastCount": 25
  },
  "src-113": {
   "name": "Teknolojioku",
@@ -334,7 +334,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 2
+  "lastCount": 5
  },
  "src-049": {
   "name": "AA Ekonomi RSS (Sanayi Bakanlığı haberleri)",
@@ -390,21 +390,21 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 17
+  "lastCount": 18
  },
  "src-157": {
   "name": "Fintechtime",
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-200": {
   "name": "NVIDIA Blog",
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 18
+  "lastCount": 0
  },
  "src-197": {
   "name": "Google AI (Keyword)",
@@ -453,7 +453,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-198": {
   "name": "Google Research",
@@ -481,7 +481,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-215": {
   "name": "MIT Technology Review",
@@ -509,7 +509,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 25
+  "lastCount": 0
  },
  "src-213": {
   "name": "Ben's Bites",
@@ -530,21 +530,21 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 2
+  "lastCount": 3
  },
  "src-223": {
   "name": "ServeTheHome",
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 6
+  "lastCount": 0
  },
  "src-218": {
   "name": "Semafor Tech",
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 0
+  "lastCount": 5
  },
  "src-210": {
   "name": "Latent Space / AINews",
@@ -558,7 +558,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-229": {
   "name": "SecurityWeek",
@@ -572,14 +572,14 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 0
+  "lastCount": 6
  },
  "src-219": {
   "name": "Platformer",
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 15
+  "lastCount": 0
  },
  "src-227": {
   "name": "The Hacker News",
@@ -593,7 +593,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-235": {
   "name": "Unit 42",
@@ -642,7 +642,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 15
+  "lastCount": 0
  },
  "src-244": {
   "name": "InfoQ",
@@ -692,7 +692,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 15
+  "lastCount": 0
  },
  "src-103": {
   "name": "Capital",
@@ -706,7 +706,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 6
+  "lastCount": 0
  },
  "src-238": {
   "name": "SANS ISC",
@@ -733,14 +733,14 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 0
+  "lastCount": 25
  },
  "src-256": {
   "name": "arXiv cs.DC + cs.AR",
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 6
+  "lastCount": 0
  },
  "src-252": {
   "name": "Lawfare Cyber & Tech",
@@ -769,7 +769,7 @@
   "fails": 0,
   "lastRun": "2026-12-18",
   "lastOk": "2026-12-18",
-  "lastCount": 5
+  "lastCount": 6
  },
  "devpost": {
   "name": "Devpost API",
