@@ -4,14 +4,14 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 2
+  "lastCount": 3
  },
  "src-018": {
   "name": "TechCrunch",
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 6
+  "lastCount": 2
  },
  "src-044": {
   "name": "Hugging Face Daily Papers",
@@ -39,7 +39,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-058": {
   "name": "DefenceTurk",
@@ -67,7 +67,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 5
+  "lastCount": 2
  },
  "src-070": {
   "name": "arXiv cs.CR yeni (aynı formatta cs.LG, cs.SE, cs.DC, cs.AR)",
@@ -220,7 +220,7 @@
  },
  "src-080": {
   "name": "FinTech İstanbul",
-  "fails": 1,
+  "fails": 2,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-18",
   "lastCount": 10,
@@ -260,7 +260,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 0
+  "lastCount": 25
  },
  "src-113": {
   "name": "Teknolojioku",
@@ -335,7 +335,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 2
+  "lastCount": 3
  },
  "src-049": {
   "name": "AA Ekonomi RSS (Sanayi Bakanlığı haberleri)",
@@ -384,18 +384,18 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-061": {
   "name": "Hacker News 200+ puan (hnrss)",
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 18
+  "lastCount": 13
  },
  "src-157": {
   "name": "Fintechtime",
-  "fails": 1,
+  "fails": 2,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-18",
   "lastCount": 10,
@@ -427,7 +427,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 1
+  "lastCount": 0
  },
  "src-173": {
   "name": "SAÜ Kariyer Merkezi staj ilanları",
@@ -455,7 +455,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-198": {
   "name": "Google Research",
@@ -476,7 +476,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 6
+  "lastCount": 0
  },
  "src-136": {
   "name": "Defence Turkey",
@@ -490,7 +490,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-217": {
   "name": "Rest of World",
@@ -504,14 +504,14 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 10
+  "lastCount": 6
  },
  "src-207": {
   "name": "Simon Willison",
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 25
+  "lastCount": 0
  },
  "src-213": {
   "name": "Ben's Bites",
@@ -532,7 +532,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 1
+  "lastCount": 3
  },
  "src-223": {
   "name": "ServeTheHome",
@@ -560,14 +560,14 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-229": {
   "name": "SecurityWeek",
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-226": {
   "name": "IEEE Spectrum",
@@ -581,7 +581,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 15
+  "lastCount": 0
  },
  "src-227": {
   "name": "The Hacker News",
@@ -606,7 +606,7 @@
  },
  "src-135": {
   "name": "HavaHaber",
-  "fails": 1,
+  "fails": 2,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-18",
   "lastCount": 0,
@@ -645,7 +645,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 15
+  "lastCount": 0
  },
  "src-244": {
   "name": "InfoQ",
@@ -663,11 +663,11 @@
  },
  "src-146": {
   "name": "MARKA – Doğu Marmara Kalkınma Ajansı",
-  "fails": 1,
+  "fails": 2,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-18",
   "lastCount": 0,
-  "lastError": "HTTPError: 415 Client Error: Unsupported Media Type for url: https://www.marka.org.tr/feed/"
+  "lastError": "ConnectTimeout: HTTPSConnectionPool(host='www.marka.org.tr', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(ho"
  },
  "src-250": {
   "name": "EU Digital Strategy",
@@ -696,7 +696,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 15
+  "lastCount": 0
  },
  "src-103": {
   "name": "Capital",
@@ -724,7 +724,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 0
+  "lastCount": 12
  },
  "src-216": {
   "name": "VentureBeat",
@@ -751,7 +751,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 2
+  "lastCount": 0
  },
  "src-251": {
   "name": "EFF Deeplinks",
@@ -773,7 +773,7 @@
   "fails": 0,
   "lastRun": "2026-12-19",
   "lastOk": "2026-12-19",
-  "lastCount": 6
+  "lastCount": 1
  },
  "devpost": {
   "name": "Devpost API",
