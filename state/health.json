@@ -4,14 +4,14 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 3
+  "lastCount": 4
  },
  "src-018": {
   "name": "TechCrunch",
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 3
+  "lastCount": 4
  },
  "src-044": {
   "name": "Hugging Face Daily Papers",
@@ -46,7 +46,7 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-001": {
   "name": "Webrazzi",
@@ -67,7 +67,7 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 7
+  "lastCount": 3
  },
  "src-070": {
   "name": "arXiv cs.CR yeni (aynı formatta cs.LG, cs.SE, cs.DC, cs.AR)",
@@ -259,7 +259,7 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 25
+  "lastCount": 0
  },
  "src-113": {
   "name": "Teknolojioku",
@@ -334,7 +334,7 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 2
+  "lastCount": 4
  },
  "src-049": {
   "name": "AA Ekonomi RSS (Sanayi Bakanlığı haberleri)",
@@ -390,14 +390,15 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 14
+  "lastCount": 8
  },
  "src-157": {
   "name": "Fintechtime",
-  "fails": 0,
+  "fails": 1,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 0
+  "lastCount": 0,
+  "lastError": "ConnectionError: HTTPSConnectionPool(host='fintechtime.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(hos"
  },
  "src-200": {
   "name": "NVIDIA Blog",
@@ -474,7 +475,7 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 0
+  "lastCount": 6
  },
  "src-136": {
   "name": "Defence Turkey",
@@ -509,7 +510,7 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 25
+  "lastCount": 0
  },
  "src-213": {
   "name": "Ben's Bites",
@@ -523,14 +524,14 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 0
+  "lastCount": 20
  },
  "src-133": {
   "name": "C4Defence",
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 1
+  "lastCount": 3
  },
  "src-223": {
   "name": "ServeTheHome",
@@ -565,14 +566,14 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-226": {
   "name": "IEEE Spectrum",
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 6
+  "lastCount": 0
  },
  "src-219": {
   "name": "Platformer",
@@ -604,10 +605,11 @@
  },
  "src-135": {
   "name": "HavaHaber",
-  "fails": 0,
+  "fails": 1,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 1
+  "lastCount": 1,
+  "lastError": "ConnectTimeout: HTTPSConnectionPool(host='www.havahaber.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='"
  },
  "src-224": {
   "name": "The Next Platform",
@@ -769,7 +771,7 @@
   "fails": 0,
   "lastRun": "2026-12-20",
   "lastOk": "2026-12-20",
-  "lastCount": 4
+  "lastCount": 2
  },
  "devpost": {
   "name": "Devpost API",
