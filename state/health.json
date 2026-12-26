@@ -4,21 +4,21 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 3
+  "lastCount": 5
  },
  "src-018": {
   "name": "TechCrunch",
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 2
+  "lastCount": 3
  },
  "src-044": {
   "name": "Hugging Face Daily Papers",
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 8
+  "lastCount": 7
  },
  "src-029": {
   "name": "The Record",
@@ -67,7 +67,7 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 7
+  "lastCount": 0
  },
  "src-070": {
   "name": "arXiv cs.CR yeni (aynı formatta cs.LG, cs.SE, cs.DC, cs.AR)",
@@ -334,7 +334,7 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 5
+  "lastCount": 1
  },
  "src-049": {
   "name": "AA Ekonomi RSS (Sanayi Bakanlığı haberleri)",
@@ -348,7 +348,7 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 25
+  "lastCount": 0
  },
  "src-104": {
   "name": "Forbes Türkiye",
@@ -390,7 +390,7 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 14
+  "lastCount": 7
  },
  "src-157": {
   "name": "Fintechtime",
@@ -474,14 +474,14 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 6
+  "lastCount": 0
  },
  "src-136": {
   "name": "Defence Turkey",
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 0
+  "lastCount": 1
  },
  "src-215": {
   "name": "MIT Technology Review",
@@ -509,7 +509,7 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 25
+  "lastCount": 0
  },
  "src-213": {
   "name": "Ben's Bites",
@@ -530,7 +530,7 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 4
+  "lastCount": 2
  },
  "src-223": {
   "name": "ServeTheHome",
@@ -579,7 +579,7 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 15
+  "lastCount": 0
  },
  "src-227": {
   "name": "The Hacker News",
@@ -721,7 +721,7 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 0
+  "lastCount": 12
  },
  "src-216": {
   "name": "VentureBeat",
@@ -770,7 +770,7 @@
   "fails": 0,
   "lastRun": "2026-12-26",
   "lastOk": "2026-12-26",
-  "lastCount": 10
+  "lastCount": 2
  },
  "devpost": {
   "name": "Devpost API",
