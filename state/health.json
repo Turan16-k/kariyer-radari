@@ -4,14 +4,14 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 2
+  "lastCount": 1
  },
  "src-018": {
   "name": "TechCrunch",
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 2
+  "lastCount": 6
  },
  "src-044": {
   "name": "Hugging Face Daily Papers",
@@ -60,14 +60,14 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-010": {
   "name": "TRT Haber · Bilim-Teknoloji",
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 6
+  "lastCount": 4
  },
  "src-070": {
   "name": "arXiv cs.CR yeni (aynı formatta cs.LG, cs.SE, cs.DC, cs.AR)",
@@ -88,7 +88,7 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-025": {
   "name": "SavunmaSanayiST",
@@ -223,7 +223,7 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 0
+  "lastCount": 10
  },
  "src-092": {
   "name": "Cumhuriyet Bilim-Teknoloji",
@@ -259,7 +259,7 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 0
+  "lastCount": 25
  },
  "src-113": {
   "name": "Teknolojioku",
@@ -334,7 +334,7 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 3
+  "lastCount": 2
  },
  "src-049": {
   "name": "AA Ekonomi RSS (Sanayi Bakanlığı haberleri)",
@@ -390,7 +390,7 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 6
+  "lastCount": 12
  },
  "src-157": {
   "name": "Fintechtime",
@@ -509,7 +509,7 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 0
+  "lastCount": 25
  },
  "src-213": {
   "name": "Ben's Bites",
@@ -530,7 +530,7 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 1
+  "lastCount": 2
  },
  "src-223": {
   "name": "ServeTheHome",
@@ -572,14 +572,14 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 0
+  "lastCount": 6
  },
  "src-219": {
   "name": "Platformer",
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 0
+  "lastCount": 15
  },
  "src-227": {
   "name": "The Hacker News",
@@ -593,7 +593,7 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 10
+  "lastCount": 0
  },
  "src-235": {
   "name": "Unit 42",
@@ -693,7 +693,7 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 0
+  "lastCount": 15
  },
  "src-103": {
   "name": "Capital",
@@ -770,7 +770,7 @@
   "fails": 0,
   "lastRun": "2026-12-27",
   "lastOk": "2026-12-27",
-  "lastCount": 0
+  "lastCount": 3
  },
  "devpost": {
   "name": "Devpost API",
